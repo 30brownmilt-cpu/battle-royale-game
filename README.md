@@ -1,1 +1,1 @@
-# battle-royale-game
+mini-battle-royale
